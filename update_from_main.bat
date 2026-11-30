@@ -7,6 +7,7 @@ set DST=%~dp0public
 robocopy "%SRC%\ko" "%DST%\ko" /MIR /NFL /NDL /NJH /NJS
 robocopy "%SRC%\en" "%DST%\en" /MIR /NFL /NDL /NJH /NJS
 robocopy "%SRC%\img" "%DST%\img" /MIR /NFL /NDL /NJH /NJS
+robocopy "%SRC%\manual" "%DST%\manual" /MIR /NFL /NDL /NJH /NJS
 copy /Y "%SRC%\style.css" "%DST%\style.css" >nul
 copy /Y "%SRC%\index.html" "%DST%\index.html" >nul
 copy /Y "%SRC%\blogfeed.js" "%DST%\blogfeed.js" >nul
