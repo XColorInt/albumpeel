@@ -45,7 +45,7 @@ code { background:var(--card); border:1px solid var(--line); border-radius:4px; 
 <p><strong>Requirements:</strong> Windows 10 or 11 — <strong>64-bit only</strong> (it cannot be installed or run on 32-bit Windows). Scans as JPG, PNG, TIF or BMP. A scan resolution of 200–300 dpi is enough (see <em>Working with many albums</em> in chapter 7).</p>
 <h1 id="2-installation-and-first-start">2. Installation and first start</h1>
 <ol>
-<li>Run the setup file (<code>AlbumPeel_Setup_1.0.0.3.exe</code>). It asks for <strong>administrator rights</strong>. About 100 MB of disk space are needed; if the Microsoft Visual C++ runtime is missing, the setup installs it for you (this can take a minute).</li>
+<li>Run the setup file (<code>AlbumPeel_Setup_1.0.0.4.exe</code>). It asks for <strong>administrator rights</strong>. About 100 MB of disk space are needed; if the Microsoft Visual C++ runtime is missing, the setup installs it for you (this can take a minute).</li>
 <li>While the setup is not code-signed yet, Windows may show an "unknown publisher" warning. If you know where the file came from, choose <em>More info → Run anyway</em>. If your antivirus blocks it, allow it.</li>
 <li>After the installation you find the program, this manual and the Readme in the Start menu under <em>AlbumPeel</em>.</li>
 <li>Close the program before you install a newer version. The new setup removes the old version; your settings and the license record are kept.</li>
@@ -257,7 +257,12 @@ code { background:var(--card); border:1px solid var(--line); border-radius:4px; 
 <td>Reduces the photos to the percentage you enter (5–99 %). <strong>(unverified)</strong></td>
 </tr>
 <tr>
-<td><strong>Resolution (dpi)</strong></td>
+<td></td>
+<td>Reduce to resolution (dpi)</td>
+<td>Reduces the photos to the value you enter (72–1200) only when the scan's dpi is higher, e.g. a 1200 dpi scan saved at 600 dpi. A scan without dpi information is saved at original size. The batch window offers the same choice as <strong>Save resolution</strong> (original · 600 · 300 dpi).</td>
+</tr>
+<tr>
+<td><strong>DPI tag</strong></td>
 <td>Keep scan value</td>
 <td>Default. The dpi of the scan is written as it is.</td>
 </tr>
@@ -374,7 +379,7 @@ code { background:var(--card); border:1px solid var(--line); border-radius:4px; 
 </tr>
 <tr>
 <td></td>
-<td>Size · Resolution (dpi)</td>
+<td>Size · DPI tag</td>
 <td>Original 1:1 · Keep scan value are the defaults (chapter 6).</td>
 </tr>
 <tr>

@@ -45,7 +45,7 @@ code { background:var(--card); border:1px solid var(--line); border-radius:4px; 
 <p><strong>사용 환경:</strong> Windows 10 또는 11 — <strong>64비트 전용</strong>(32비트 Windows 에서는 설치·실행되지 않습니다). 스캔 파일은 JPG · PNG · TIF · BMP. 스캔 해상도는 200~300 dpi 면 충분합니다(7장 <em>대량 작업 요령</em> 참고).</p>
 <h1 id="2">2. 설치와 시작</h1>
 <ol>
-<li>설치 파일(<code>AlbumPeel_Setup_1.0.0.3.exe</code>)을 실행합니다. <strong>관리자 권한</strong>을 물어 봅니다. 설치에는 약 100 MB 가 필요하며, 필요한 Microsoft Visual C++ 런타임이 없으면 설치 중에 자동으로 설치됩니다(1분쯤 걸릴 수 있습니다).</li>
+<li>설치 파일(<code>AlbumPeel_Setup_1.0.0.4.exe</code>)을 실행합니다. <strong>관리자 권한</strong>을 물어 봅니다. 설치에는 약 100 MB 가 필요하며, 필요한 Microsoft Visual C++ 런타임이 없으면 설치 중에 자동으로 설치됩니다(1분쯤 걸릴 수 있습니다).</li>
 <li>설치 파일이 아직 코드 서명 전이면 Windows 가 "알 수 없는 게시자" 경고를 보여 줄 수 있습니다. 출처를 알고 있는 파일이면 <em>추가 정보 → 실행</em> 으로 계속하세요. 백신 프로그램이 막으면 허용해 주세요.</li>
 <li>설치가 끝나면 시작 메뉴 → <em>AlbumPeel</em> 에서 프로그램, 사용 설명서, Readme 를 열 수 있습니다.</li>
 <li>새 버전을 설치할 때는 프로그램을 먼저 닫으세요. 새 설치 파일이 이전 버전을 지우고, 설정과 라이선스 기록은 그대로 유지됩니다.</li>
@@ -257,7 +257,12 @@ code { background:var(--card); border:1px solid var(--line); border-radius:4px; 
 <td>입력한 비율(5~99 %)로 줄입니다. <strong>(미검증)</strong></td>
 </tr>
 <tr>
-<td><strong>해상도(dpi)</strong></td>
+<td></td>
+<td>해상도로 줄이기 (dpi)</td>
+<td>스캔의 dpi 가 입력한 값(72~1200)보다 높을 때만 그 해상도로 줄입니다. 예: 1200 dpi 스캔 → 600 dpi. 스캔에 dpi 정보가 없으면 원본 크기로 저장합니다. 배치 창의 <strong>저장 해상도</strong>(원본 · 600 · 300 dpi)에서 바로 고를 수도 있습니다.</td>
+</tr>
+<tr>
+<td><strong>dpi 표기</strong></td>
 <td>스캔 값 유지</td>
 <td>기본값. 스캔의 dpi 를 그대로 기록합니다.</td>
 </tr>
@@ -373,7 +378,7 @@ code { background:var(--card); border:1px solid var(--line); border-radius:4px; 
 </tr>
 <tr>
 <td></td>
-<td>크기 · 해상도(dpi)</td>
+<td>크기 · dpi 표기</td>
 <td>원본 1:1 · 스캔 값 유지가 기본입니다(6장).</td>
 </tr>
 <tr>
